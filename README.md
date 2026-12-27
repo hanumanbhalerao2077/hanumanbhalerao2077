@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F172A,100:0891B2&height=180&section=header&text=Hanuman%20Bhalerao&fontSize=42&fontColor=67E8F9&animation=fadeIn&fontAlignY=38&desc=DevOps%20%7C%20Cloud%20%7C%20Automation%20Engineer&descAlignY=58&descSize=18" width="100%" alt="Hanuman Bhalerao profile banner"/>
-
-<img src="https://avatars.githubusercontent.com/u/183268353?v=4" width="160" height="160" alt="Hanuman Bhalerao GitHub avatar"/>
+<a href="https://github.com/hanumanbhalerao2077">
+  <img src="assets/cloud-devops-banner.svg" width="100%" alt="Cloud engineering platform banner"/>
+</a>
 
 <a href="https://github.com/hanumanbhalerao2077">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1200&color=22D3EE&center=true&vCenter=true&width=760&lines=DevOps+%7C+Cloud+Engineer;CI%2FCD+%7C+Containers+%7C+Infrastructure+as+Code;Linux+%7C+Observability+%7C+Automation;AI+Systems+%7C+FDE+Workflow+Exposure" alt="Typing introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1200&color=22D3EE&center=true&vCenter=true&width=760&lines=DevOps+%7C+Cloud+Engineer;CI%2FCD+%7C+Containers+%7C+Infrastructure+as+Code;Linux+%7C+Observability+%7C+Automation;AI+Systems+%7C+FDE+Workflow+Exposure" alt="DevOps and cloud engineering introduction"/>
 </a>
 
 <p>
@@ -15,17 +15,17 @@
 
 </div>
 
-## 👋 About Me
+## About Me
 
-I am a DevOps and Cloud Engineer focused on reliable automation, practical infrastructure, and observable production workflows. My hands-on work spans CI/CD, containers, Linux systems, infrastructure as code, monitoring, and cloud architecture concepts.
+I am a DevOps / Cloud Engineer with 6 months of hands-on production-environment internship experience, focused on reliable automation, practical infrastructure, and observable delivery workflows.
 
-I also have exposure to AI engineering and Forward Deployed Engineer workflows, including AI agent architecture, system integration concepts, API-driven services, asynchronous processing, and secure data workflows.
+My experience spans CI/CD automation, Docker and Kubernetes, AWS and Azure, Linux and networking troubleshooting, Terraform and Ansible, and monitoring with Prometheus and Grafana. I also have exposure to AI systems and Forward Deployed Engineer workflows, including AI agent architecture, API-driven integrations, asynchronous processing, and secure data workflows.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>🚀 Engineering Focus</h3>
+<h3>Engineering Focus</h3>
 
 <ul>
 <li>Cloud infrastructure and automation</li>
@@ -39,7 +39,7 @@ I also have exposure to AI engineering and Forward Deployed Engineer workflows, 
 </td>
 <td width="50%" valign="top">
 
-<h3>🧠 Systems & AI Exposure</h3>
+<h3>Systems &amp; AI Exposure</h3>
 
 <ul>
 <li>AI agent architecture and workflows</li>
@@ -56,32 +56,46 @@ I also have exposure to AI engineering and Forward Deployed Engineer workflows, 
 
 ---
 
-## 💼 Experience
+## Experience
 
 <details open>
-<summary><b>DevOps Internship — 6 Months</b></summary>
+<summary><b>DevOps Internship — 6 Months in a Production Environment</b></summary>
 
 <br/>
 
-- Worked with **5+ GitHub Actions CI/CD pipelines**.
-- Managed **10+ Docker containers using Docker Compose** across development and production environments.
-- Supported **20+ deployments**, release validation, and rollback activities.
-- Troubleshot **15+ production issues** involving deployment, Docker, networking, DNS, and SSL/TLS.
-- Worked with **Caddy reverse proxy**, DNS routing, and SSL/TLS configuration.
-- Used **Prometheus and Grafana** for monitoring.
+<table>
+<tr>
+<th align="center">CI/CD</th>
+<th align="center">Containers</th>
+<th align="center">Deployments</th>
+<th align="center">Production Issues</th>
+</tr>
+<tr>
+<td align="center"><b>5+</b><br/>GitHub Actions pipelines</td>
+<td align="center"><b>10+</b><br/>Docker containers</td>
+<td align="center"><b>20+</b><br/>Supported deployments</td>
+<td align="center"><b>15+</b><br/>Troubleshot issues</td>
+</tr>
+</table>
+
+- Managed Docker containers with Docker Compose across development and production environments.
+- Supported deployment, release validation, and rollback activities.
+- Troubleshot deployment, Docker, networking, DNS, and SSL/TLS issues.
+- Worked with Caddy reverse proxy, DNS routing, and SSL/TLS configuration.
+- Used Prometheus and Grafana for monitoring.
 - Supported backup and synchronization workflows.
 
 </details>
 
 <details>
-<summary><b>Forward Deployed Engineer (FDE) Experience — Exposure</b></summary>
+<summary><b>Forward Deployed Engineer — Workflow Exposure</b></summary>
 
 <br/>
 
-- Exposure to **AI-powered workplace intelligence systems**.
-- Explored **AI agent architecture** and agent-based workflows.
-- Worked with **AWS cloud architecture concepts**.
-- Studied **API Gateway, FastAPI, asynchronous processing, and PostgreSQL-based architecture**.
+- Exposure to AI-powered workplace intelligence systems.
+- Explored AI agent architecture and agent-based workflows.
+- Worked with AWS cloud architecture concepts.
+- Studied API Gateway, FastAPI, asynchronous processing, and PostgreSQL-based architecture.
 - Worked on technical research, system analysis, integration concepts, and secure data workflows.
 - Prepared technical documentation and applied structured problem-solving.
 
@@ -89,57 +103,37 @@ I also have exposure to AI engineering and Forward Deployed Engineer workflows, 
 
 ---
 
-## 🧰 Technical Skills
+## Technical Skills
 
 <div align="center">
 
-### Cloud
+### Cloud & Infrastructure
 
-<img src="https://skillicons.dev/icons?i=aws,azure&theme=dark" alt="AWS and Azure"/>
+<img src="https://skillicons.dev/icons?i=aws,azure,terraform,ansible&theme=dark" alt="AWS, Azure, Terraform and Ansible"/>
 
-### Containers & Orchestration
+### Containers & Delivery
 
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,helm&theme=dark" alt="Docker, Kubernetes and Helm"/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,helm,githubactions,jenkins,git&theme=dark" alt="Docker, Kubernetes, Helm, GitHub Actions, Jenkins and Git"/>
 
-### CI/CD & Version Control
+### Observability & Systems
 
-<img src="https://skillicons.dev/icons?i=githubactions,jenkins,git&theme=dark" alt="GitHub Actions, Jenkins and Git"/>
-
-### Infrastructure as Code
-
-<img src="https://skillicons.dev/icons?i=terraform,ansible&theme=dark" alt="Terraform and Ansible"/>
-
-### Monitoring
-
-<img src="https://skillicons.dev/icons?i=prometheus,grafana&theme=dark" alt="Prometheus and Grafana"/>
-
-### Programming
-
-<img src="https://skillicons.dev/icons?i=python,bash,js&theme=dark" alt="Python, Bash and JavaScript"/>
+<img src="https://skillicons.dev/icons?i=prometheus,grafana,linux,bash&theme=dark" alt="Prometheus, Grafana, Linux and Bash"/>
 
 ### Backend & AI
 
-<img src="https://skillicons.dev/icons?i=fastapi,postgresql&theme=dark" alt="FastAPI and PostgreSQL"/>
+<img src="https://skillicons.dev/icons?i=python,fastapi,postgresql,js&theme=dark" alt="Python, FastAPI, PostgreSQL and JavaScript"/>
 
 <br/>
 
-`REST APIs` · `Generative AI` · `RAG`
-
-### Operating Systems & Networking
-
-<img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux"/>
-
-<br/>
-
-`TCP/IP` · `DNS` · `SSL/TLS`
+`REST APIs` · `Generative AI` · `RAG` · `TCP/IP` · `DNS` · `SSL/TLS`
 
 </div>
 
 ---
 
-## 🛠️ Selected Projects
+## Selected Projects
 
-Projects below were selected from my public repositories after inspecting their source code and configuration files. They are original hands-on work and are presented without claiming production deployment.
+Engineering reliable cloud platforms through automation, scalability, and intelligent operations.
 
 <table>
 <tr>
@@ -202,45 +196,9 @@ Projects below were selected from my public repositories after inspecting their 
 
 ---
 
-## 📊 GitHub Statistics
+## GitHub Statistics
 
 <div align="center">
-
-<table>
-<tr>
-<td align="center">
-
-<h3>Profile Snapshot</h3>
-
-<table>
-<tr><th>Metric</th><th>Current value</th></tr>
-<tr><td>Contributions in last 12 months</td><td>113</td></tr>
-<tr><td>Following</td><td>3</td></tr>
-</table>
-
-<sub>Fetched from GitHub API at README creation time.</sub>
-
-</td>
-<td align="center">
-
-<h3>Primary Repository Languages</h3>
-
-<table>
-<tr><th>Language</th><th>Public repositories</th></tr>
-<tr><td>JavaScript</td><td>4</td></tr>
-<tr><td>HTML</td><td>4</td></tr>
-<tr><td>Python</td><td>3</td></tr>
-<tr><td>Shell</td><td>2</td></tr>
-<tr><td>TypeScript</td><td>2</td></tr>
-</table>
-
-<sub>Based on each repository's primary language.</sub>
-
-</td>
-</tr>
-</table>
-
-<br/>
 
 <a href="https://github.com/users/hanumanbhalerao2077/contributions">
   <img src="https://ghchart.rshah.org/22D3EE/hanumanbhalerao2077" alt="GitHub contribution calendar"/>
@@ -276,13 +234,13 @@ The repository includes a GitHub Actions workflow that generates the contributio
   </picture>
 </div>
 
-<b>Required GitHub setting:</b> In repository **Settings → Actions → General → Workflow permissions**, select **Read and write permissions**. Actions must be enabled. The first workflow run creates the `output` branch; the image appears after that run completes.
+**Required GitHub setting:** In repository **Settings → Actions → General → Workflow permissions**, select **Read and write permissions**. Actions must be enabled. The first workflow run creates the `output` branch; the image appears after that run completes.
 
 </details>
 
 ---
 
-## 🤝 Connect
+## Connect
 
 <div align="center">
 
