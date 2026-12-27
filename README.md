@@ -212,9 +212,9 @@ Engineering reliable cloud platforms through automation, scalability, and intell
 </thead>
 <tbody>
 <tr><td>Current streak</td><td><b>2 days</b></td><td>Longest streak</td><td><b>5 days</b></td></tr>
-<tr><td>Total contributions (365d)</td><td><b>109</b></td><td>Commits (365d)</td><td><b>70</b></td></tr>
-<tr><td>Pull requests (365d)</td><td><b>7</b></td><td>Issues (365d)</td><td><b>0</b></td></tr>
-<tr><td>Reviews (365d)</td><td><b>0</b></td><td>Public repositories</td><td><b>56</b></td></tr>
+<tr><td>Total contributions (365d)</td><td><b>113</b></td><td>Commits (365d)</td><td><b>70</b></td></tr>
+<tr><td>Pull requests (365d)</td><td><b>10</b></td><td>Issues (365d)</td><td><b>0</b></td></tr>
+<tr><td>Reviews (365d)</td><td><b>0</b></td><td>Public repositories</td><td><b>57</b></td></tr>
 <tr><td>Followers</td><td><b>0</b></td><td>Following</td><td><b>3</b></td></tr>
 </tbody>
 </table>
@@ -232,7 +232,7 @@ Engineering reliable cloud platforms through automation, scalability, and intell
 <tr><td>SCSS</td><td>4.6%</td></tr>
 <tr><td>HCL</td><td>2.2%</td></tr>
 <tr><td>TypeScript</td><td>1.4%</td></tr>
-<tr><td>Python</td><td>0.7%</td></tr>
+<tr><td>Python</td><td>0.8%</td></tr>
 </tbody>
 </table>
 <!-- github-stats:end -->
