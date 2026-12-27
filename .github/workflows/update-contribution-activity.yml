@@ -1,0 +1,45 @@
+name: Update GitHub Contribution Activity
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-activity
+  cancel-in-progress: true
+
+jobs:
+  update-contribution-activity:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Refresh recent contribution activity
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python .github/scripts/update-contribution-activity.py
+
+      - name: Commit and push generated profile data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/contribution-calendar.svg
+          if git diff --cached --quiet; then
+            echo "No README changes."
+            exit 0
+          fi
+          git commit -m "chore: update contribution activity"
+          git push

@@ -196,47 +196,75 @@ Engineering reliable cloud platforms through automation, scalability, and intell
 
 ---
 
-## GitHub Statistics
+## GitHub Statistics & Contribution Activity
+
+<!-- GitHub Actions refreshes this API-generated data daily. The local SVG and README block are updated only when GitHub data changes. -->
+
+<!-- github-stats:start -->
+<table>
+<thead>
+<tr>
+<th>Contribution metric</th>
+<th>Value</th>
+<th>Profile metric</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Current streak</td><td><b>2 days</b></td><td>Longest streak</td><td><b>3 days</b></td></tr>
+<tr><td>Total contributions (365d)</td><td><b>108</b></td><td>Commits (365d)</td><td><b>69</b></td></tr>
+<tr><td>Pull requests (365d)</td><td><b>7</b></td><td>Issues (365d)</td><td><b>0</b></td></tr>
+<tr><td>Reviews (365d)</td><td><b>0</b></td><td>Public repositories</td><td><b>56</b></td></tr>
+<tr><td>Followers</td><td><b>0</b></td><td>Following</td><td><b>3</b></td></tr>
+</tbody>
+</table>
+
+<h4>Most-used programming languages</h4>
+<table>
+<thead>
+<tr><th>Language</th><th>Usage</th></tr>
+</thead>
+<tbody>
+<tr><td>JavaScript</td><td>44.5%</td></tr>
+<tr><td>HTML</td><td>24.4%</td></tr>
+<tr><td>CSS</td><td>15.4%</td></tr>
+<tr><td>Less</td><td>4.7%</td></tr>
+<tr><td>SCSS</td><td>4.6%</td></tr>
+<tr><td>HCL</td><td>2.2%</td></tr>
+<tr><td>TypeScript</td><td>1.4%</td></tr>
+<tr><td>Python</td><td>0.7%</td></tr>
+</tbody>
+</table>
+<!-- github-stats:end -->
 
 <div align="center">
 
 <a href="https://github.com/users/hanumanbhalerao2077/contributions">
-  <img src="https://ghchart.rshah.org/22D3EE/hanumanbhalerao2077" alt="GitHub contribution calendar"/>
+  <img src="assets/contribution-calendar.svg" width="100%" alt="GitHub contribution calendar"/>
 </a>
 
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=hanumanbhalerao2077&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-
 </div>
 
-<details>
-<summary><b>Contribution Activity & Achievements</b></summary>
+### Recent Contribution Activity
 
-<br/>
+<!-- Recent public authored commits from the last 30 days. The full historical contribution calendar appears above. -->
 
-- [Open the GitHub contribution activity graph](https://github.com/users/hanumanbhalerao2077/contributions)
-- [View GitHub achievements on my profile](https://github.com/hanumanbhalerao2077?tab=achievements)
-
-</details>
-
-<details>
-<summary><b>Animated Contribution Snake</b></summary>
-
-<br/>
-
-The repository includes a GitHub Actions workflow that generates the contribution snake on pushes to `main`, a daily schedule, or manual dispatch. The workflow publishes SVG output to the `output` branch.
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hanumanbhalerao2077/hanumanbhalerao2077/output/github-contribution-grid-snake-dark.svg"/>
-    <img src="https://raw.githubusercontent.com/hanumanbhalerao2077/hanumanbhalerao2077/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake"/>
-  </picture>
-</div>
-
-**Required GitHub setting:** In repository **Settings → Actions → General → Workflow permissions**, select **Read and write permissions**. Actions must be enabled. The first workflow run creates the `output` branch; the image appears after that run completes.
-
-</details>
+<!-- github-activity:start -->
+<table>
+<thead>
+<tr>
+<th>Repository</th>
+<th>Commits (30d)</th>
+<th>Latest commit</th>
+<th>Date (UTC)</th>
+</tr>
+</thead>
+<tbody>
+<tr><td><a href="https://github.com/hanumanbhalerao2077/k8s-kind-voting-app">hanumanbhalerao2077/k8s-kind-voting-app</a></td><td>4</td><td><a href="https://github.com/hanumanbhalerao2077/k8s-kind-voting-app/commit/a3652f21dee5147428de99c412a076853f0aab7b">ci(docs): improve pipeline security and operational guidance</a></td><td>2026-12-26</td></tr>
+<tr><td><a href="https://github.com/hanumanbhalerao2077/Jerney">hanumanbhalerao2077/Jerney</a></td><td>4</td><td><a href="https://github.com/hanumanbhalerao2077/Jerney/commit/9555cd1556978d7f1a5bfde9d735a26dcd9ef68c">docs: improve setup and architecture documentation</a></td><td>2026-12-26</td></tr>
+</tbody>
+</table>
+<!-- github-activity:end -->
 
 ---
 
