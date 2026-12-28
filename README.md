@@ -211,10 +211,10 @@ Engineering reliable cloud platforms through automation, scalability, and intell
 </tr>
 </thead>
 <tbody>
-<tr><td>Current streak</td><td><b>2 days</b></td><td>Longest streak</td><td><b>5 days</b></td></tr>
-<tr><td>Total contributions (365d)</td><td><b>113</b></td><td>Commits (365d)</td><td><b>70</b></td></tr>
+<tr><td>Current streak</td><td><b>3 days</b></td><td>Longest streak</td><td><b>5 days</b></td></tr>
+<tr><td>Total contributions (365d)</td><td><b>122</b></td><td>Commits (365d)</td><td><b>79</b></td></tr>
 <tr><td>Pull requests (365d)</td><td><b>10</b></td><td>Issues (365d)</td><td><b>0</b></td></tr>
-<tr><td>Reviews (365d)</td><td><b>0</b></td><td>Public repositories</td><td><b>57</b></td></tr>
+<tr><td>Reviews (365d)</td><td><b>0</b></td><td>Public repositories</td><td><b>58</b></td></tr>
 <tr><td>Followers</td><td><b>0</b></td><td>Following</td><td><b>3</b></td></tr>
 </tbody>
 </table>
@@ -260,6 +260,7 @@ Engineering reliable cloud platforms through automation, scalability, and intell
 </tr>
 </thead>
 <tbody>
+<tr><td><a href="https://github.com/hanumanbhalerao2077/langchain-document-loaders-lab">hanumanbhalerao2077/langchain-document-loaders-lab</a></td><td>9</td><td><a href="https://github.com/hanumanbhalerao2077/langchain-document-loaders-lab/commit/5c7b4d389aed5d1d92b9142234851840b781036a">Finalize sample data relocation</a></td><td>2026-12-28</td></tr>
 <tr><td><a href="https://github.com/hanumanbhalerao2077/k8s-kind-voting-app">hanumanbhalerao2077/k8s-kind-voting-app</a></td><td>4</td><td><a href="https://github.com/hanumanbhalerao2077/k8s-kind-voting-app/commit/a3652f21dee5147428de99c412a076853f0aab7b">ci(docs): improve pipeline security and operational guidance</a></td><td>2026-12-26</td></tr>
 <tr><td><a href="https://github.com/hanumanbhalerao2077/Jerney">hanumanbhalerao2077/Jerney</a></td><td>4</td><td><a href="https://github.com/hanumanbhalerao2077/Jerney/commit/9555cd1556978d7f1a5bfde9d735a26dcd9ef68c">docs: improve setup and architecture documentation</a></td><td>2026-12-26</td></tr>
 </tbody>
